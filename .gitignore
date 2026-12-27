@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local photo input/output folders and runtime state
+Photo/
+Ready Photo/
+.uniq_state.json
+*.log
